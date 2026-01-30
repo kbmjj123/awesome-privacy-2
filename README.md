@@ -33,6 +33,7 @@ This list is for individuals, developers, journalists, activists, and anyone int
 - [PrivacyTools.io](https://www.privacytools.io/) – Comprehensive privacy tool recommendations.
 - [Restore Privacy](https://restoreprivacy.com/) – Independent research and reviews of privacy tools.
 - [PRISM Break](https://prism-break.org/) – Tools to opt out of surveillance programs.
+- [BulkPicTools](https://bulkpictools.com/) - A web-based privacy tool for batch image processing (clean EXIF, compress, convert). Runs entirely in the browser (Client-side), meaning no user files are ever uploaded to a server.
 
 ## Privacy Browsers
 
